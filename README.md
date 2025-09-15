@@ -10,5 +10,7 @@ A fun and interactive Pygame game where a bouncing “CLICK ME!” text floats a
 1. Make sure Python 3.x is installed.
 2. Clone this repository:
    ```bash
-   git clone [your-repo-url](https://github.com/LeenAlHarash/Shatter-Click-)
+   git clone ( https://github.com/LeenAlHarash/Shatter_Click )
    cd shatter-click
+   python shatter_click.py
+Install **pip install pygame** if needed
